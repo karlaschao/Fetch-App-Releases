@@ -1,17 +1,31 @@
-# Fetch
+# Fetch Releases
 
-A lightweight Windows desktop application for downloading and converting video and audio.
+Fetch is a Windows desktop application for saving video and audio from supported online sources.
 
-## Download
+This public repository contains **release information and installer downloads only**. Fetch source code and build configuration are maintained in a separate private repository.
 
-Download the latest version of Fetch from the **Releases** section of this repository.
+## Download Fetch v2
 
-### Windows
+Download the current Windows installer from the [latest release](https://github.com/karlaschao/Fetch-App-Releases/releases/latest), then run it to install or upgrade Fetch.
 
-Fetch currently supports Windows 10 and Windows 11.
+## What is new in v2
 
-## About
+Fetch v2 is a complete PySide6 and QML rebuild with a refined desktop experience and a stronger download workflow:
 
-Fetch provides a simple desktop interface for downloading video and audio, with selectable formats and quality settings, download queues, progress monitoring and support for a range of video sources.
+- Light and dark themes with consistent controls and typography.
+- Automatic link analysis, media artwork, metadata, and cached previews.
+- Multiple-link preview navigation and queued downloads.
+- Video and audio modes with MP4, MKV, WEBM, MOV, MP3, M4A, AAC, FLAC, WAV, OPUS, and OGG output.
+- Real source quality choices, maximum available quality support, and file-size estimates.
+- Video/audio stream merging, pause and cancel controls, retry handling, and download reordering.
+- Download, history, and user-friendly log views, plus open-folder, open-file, copy, and choose-an-app actions.
 
-This repository is used for public releases of Fetch. The application source code is maintained separately.
+## Upgrading from v1
+
+The v2 installer uses the same Windows application identity as Fetch v1. Installing v2 upgrades the existing Fetch installation instead of creating a second copy. Your downloaded media and Fetch cache are not removed.
+
+## Requirements
+
+Fetch v2 supports 64-bit Windows 10 and Windows 11. Windows may show a SmartScreen warning because the installer is not code-signed.
+
+The automatically generated Source code ZIP and TAR links on GitHub contain this release repository's documentation only; Fetch application source is not published here.
