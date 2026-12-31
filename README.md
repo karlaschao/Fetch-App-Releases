@@ -20,7 +20,8 @@ Get the latest release from the [latest release page](https://github.com/karlasc
 
 ## Highlights in Fetch v3
 
-- **Unified Windows & Android App:** Rebuilt in Kotlin & Compose Multiplatform with the Red Horizon interface (**Auto**, **Horizon**, **Black**, and **Light** themes), native Windows 11 DWM titlebar theming, and edge-to-edge Android support.
+- **Unified Windows & Android App:** Rebuilt in Kotlin & Compose Multiplatform with the Red Horizon interface (**Auto**, **Horizon**, **Black**, and **Light** themes), a theme-matched Windows startup screen, native Windows 11 DWM titlebar theming, Windows System Tray + minimize-to-tray + desktop notifications, opt-in clipboard link watching, and edge-to-edge Android support.
+- **In-App App & Engine Updates:** Automatically checks `karlaschao/Fetch-App-Releases` for new Fetch releases on both platforms, plus one-tap `yt-dlp` updates (Stable or Nightly) with SHA-256 integrity verification on Windows and one-click redacted diagnostics export.
 - **Full `yt-dlp` + `FFmpeg` Engine:** Supports YouTube, 1,700+ sites, playlists/channels (`--flat-playlist` picker + `--download-archive`), and direct HLS (`.m3u8`), DASH (`.mpd`), and progressive streams in `MP4`, `MKV`, `WEBM`, `MOV`, `MP3`, `M4A`, `AAC`, `FLAC`, `WAV`, `OPUS`, and `OGG`.
 - **Live Concurrent Queue & Recovery:** Add new links while downloads are running, run 1–4 simultaneous transfers, pause/resume/cancel jobs individually via `--continue`, and recover interrupted queues after restarts.
 - **Smart Media & Preset Controls:** One-tap Download Presets (**4K Archive**, **1080p MP4**, **Music FLAC**, **Podcast MP3**, plus custom presets), estimated file sizes per quality, full 4K/1440p MP4 resolution priority, SponsorBlock & chapters (embed/split), subtitles (`Embed` / `.srt`), audio bitrates, filename templates, and per-link clip trimming.
