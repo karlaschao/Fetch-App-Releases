@@ -1,31 +1,39 @@
 # Fetch Releases
 
-Fetch is a Windows desktop application for saving video and audio from supported online sources.
+**Any stream. Anywhere. Saved your way.**
 
-This public repository contains **release information and installer downloads only**. Fetch source code and build configuration are maintained in a separate private repository.
+Fetch v3 is a unified **Windows + Android** video, audio, and streaming-URL downloader powered by `yt-dlp` and `FFmpeg`.
 
-## Download Fetch v2
+This public repository contains **release information and verified downloads only**. Fetch source code and build configuration are maintained in a separate private repository.
 
-Download the current Windows installer from the [latest release](https://github.com/karlaschao/Fetch-App-Releases/releases/latest), then run it to install or upgrade Fetch.
+## Download Fetch v3
 
-## What is new in v2
+Get the latest release from the [latest release page](https://github.com/karlaschao/Fetch-App-Releases/releases/latest):
 
-Fetch v2 is a complete PySide6 and QML rebuild with a refined desktop experience and a stronger download workflow:
+| Platform | File | Notes |
+| :--- | :--- | :--- |
+| **Windows 10 / 11 (64-bit)** | `Fetch-vX.Y.Z-Setup.exe` | Recommended installer. Upgrades Fetch v1, v2, and v3 in place while keeping your downloads and settings. |
+| **Windows 10 / 11 (Portable)** | `Fetch-vX.Y.Z-windows-portable.zip` | Extract anywhere and run `Fetch.exe` (includes bundled `yt-dlp`, `FFmpeg`, `FFprobe`, and `Deno`). |
+| **Android 7.0+ (Modern phones)** | `Fetch-vX.Y.Z-android-arm64-v8a.apk` | Recommended for most modern Android devices (smaller download). |
+| **Android 7.0+ (Universal)** | `Fetch-vX.Y.Z-android-universal.apk` | Fallback APK for older 32-bit ARM or x86_64 Android devices. |
+| **Checksums** | `SHA256SUMS.txt` | SHA-256 verification digests for every file in the release. |
 
-- Light and dark themes with consistent controls and typography.
-- Automatic link analysis, media artwork, metadata, and cached previews.
-- Multiple-link preview navigation and queued downloads.
-- Video and audio modes with MP4, MKV, WEBM, MOV, MP3, M4A, AAC, FLAC, WAV, OPUS, and OGG output.
-- Real source quality choices, maximum available quality support, and file-size estimates.
-- Video/audio stream merging, pause and cancel controls, retry handling, and download reordering.
-- Download, history, and user-friendly log views, plus open-folder, open-file, copy, and choose-an-app actions.
+## Highlights in Fetch v3
 
-## Upgrading from v1
+- **Unified Windows & Android App:** Rebuilt in Kotlin & Compose Multiplatform with the Red Horizon interface (**Horizon**, **Black**, and **Light** themes), native Windows 11 DWM titlebar theming, and edge-to-edge Android support.
+- **Full `yt-dlp` + `FFmpeg` Engine:** Supports YouTube, 1,700+ sites, and direct HLS (`.m3u8`), DASH (`.mpd`), and progressive streams in `MP4`, `MKV`, `WEBM`, `MOV`, `MP3`, `M4A`, `AAC`, `FLAC`, `WAV`, `OPUS`, and `OGG`.
+- **Live Concurrent Queue & Recovery:** Add new links while downloads are running, run 1–4 simultaneous transfers, pause/resume/cancel jobs individually via `--continue`, and recover interrupted queues after restarts.
+- **Smart Media Controls:** Estimated file sizes per quality, full 4K/1440p MP4 resolution priority (with an optional H.264 compatibility toggle), embedded or sidecar `.srt` subtitles, and per-link clip time-range trimming.
+- **Android Stream Browser & Share-to-Fetch:** Intercept hidden `.m3u8`/`.mpd`/`.mp4` streams with live headers/cookies, share links straight from YouTube/TikTok/Instagram/browsers into the live-preview Quick Fetch sheet, and get actionable Open/Share/Retry background notifications.
+- **One-Tap `yt-dlp` Updates:** Update `yt-dlp` (Stable or Nightly) directly from Settings with SHA-256 integrity checks on Windows.
 
-The v2 installer uses the same Windows application identity as Fetch v1. Installing v2 upgrades the existing Fetch installation instead of creating a second copy. Your downloaded media and Fetch cache are not removed.
+## Upgrading from Fetch v1 or v2 (Windows)
 
-## Requirements
+`Fetch-vX.Y.Z-Setup.exe` preserves Fetch's Windows application identity (`AppId`). Running the installer upgrades an existing v1 or v2 installation in place, removes old v2 runtime files, and keeps your downloaded media and `%LOCALAPPDATA%\Fetch` data intact.
 
-Fetch v2 supports 64-bit Windows 10 and Windows 11. Windows may show a SmartScreen warning because the installer is not code-signed.
+## Installation Notes
 
-The automatically generated Source code ZIP and TAR links on GitHub contain this release repository's documentation only; Fetch application source is not published here.
+- **Windows:** Windows SmartScreen may show a warning because the installer is not EV code-signed. Verify the SHA-256 hash against `SHA256SUMS.txt` (`Get-FileHash Fetch-vX.Y.Z-Setup.exe -Algorithm SHA256`) before running.
+- **Android:** Enable *Install unknown apps* for your browser or file manager when sideloading the APK.
+
+The automatically generated GitHub Source code ZIP/TAR links on release pages contain this release repository's documentation only; Fetch application source is not published here.
