@@ -20,11 +20,12 @@ Get the latest release from the [latest release page](https://github.com/karlasc
 
 ## Highlights in Fetch v3
 
-- **Unified Windows & Android App:** Rebuilt in Kotlin & Compose Multiplatform with the Red Horizon interface (**Horizon**, **Black**, and **Light** themes), native Windows 11 DWM titlebar theming, and edge-to-edge Android support.
-- **Full `yt-dlp` + `FFmpeg` Engine:** Supports YouTube, 1,700+ sites, and direct HLS (`.m3u8`), DASH (`.mpd`), and progressive streams in `MP4`, `MKV`, `WEBM`, `MOV`, `MP3`, `M4A`, `AAC`, `FLAC`, `WAV`, `OPUS`, and `OGG`.
+- **Unified Windows & Android App:** Rebuilt in Kotlin & Compose Multiplatform with the Red Horizon interface (**Auto**, **Horizon**, **Black**, and **Light** themes), native Windows 11 DWM titlebar theming, and edge-to-edge Android support.
+- **Full `yt-dlp` + `FFmpeg` Engine:** Supports YouTube, 1,700+ sites, playlists/channels (`--flat-playlist` picker + `--download-archive`), and direct HLS (`.m3u8`), DASH (`.mpd`), and progressive streams in `MP4`, `MKV`, `WEBM`, `MOV`, `MP3`, `M4A`, `AAC`, `FLAC`, `WAV`, `OPUS`, and `OGG`.
 - **Live Concurrent Queue & Recovery:** Add new links while downloads are running, run 1–4 simultaneous transfers, pause/resume/cancel jobs individually via `--continue`, and recover interrupted queues after restarts.
-- **Smart Media Controls:** Estimated file sizes per quality, full 4K/1440p MP4 resolution priority (with an optional H.264 compatibility toggle), embedded or sidecar `.srt` subtitles, and per-link clip time-range trimming.
-- **Android Stream Browser & Share-to-Fetch:** Intercept hidden `.m3u8`/`.mpd`/`.mp4` streams with live headers/cookies, share links straight from YouTube/TikTok/Instagram/browsers into the live-preview Quick Fetch sheet, and get actionable Open/Share/Retry background notifications.
+- **Smart Media & Preset Controls:** One-tap Download Presets (**4K Archive**, **1080p MP4**, **Music FLAC**, **Podcast MP3**, plus custom presets), estimated file sizes per quality, full 4K/1440p MP4 resolution priority, SponsorBlock & chapters (embed/split), subtitles (`Embed` / `.srt`), audio bitrates, filename templates, and per-link clip trimming.
+- **Network Controls:** Configurable speed limits, HTTP/SOCKS5 proxy support, Force IPv4, and Android **Wi-Fi only** auto-pause/resume on metered cellular networks.
+- **Android Stream Browser & Share-to-Fetch:** Built-in ad/popup blocker, smart `HLS MASTER` stream ranking, Desktop Site toggle, live-cookie **Page** capture, live-preview **Share → Fetch Media** with presets, and actionable Open/Share/Retry background notifications.
 - **One-Tap `yt-dlp` Updates:** Update `yt-dlp` (Stable or Nightly) directly from Settings with SHA-256 integrity checks on Windows.
 
 ## Upgrading from Fetch v1 or v2 (Windows)
